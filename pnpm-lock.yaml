@@ -381,8 +381,8 @@ importers:
         specifier: 9.10.4
         version: 9.10.4(react@19.3.0)
       match-sorter:
-        specifier: 8.3.0
-        version: 8.3.0
+        specifier: 8.4.0
+        version: 8.4.0
       memoize-one:
         specifier: 6.0.0
         version: 6.0.0
@@ -4373,8 +4373,8 @@ packages:
       vue:
         optional: true
 
-  match-sorter@8.3.0:
-    resolution: {integrity: sha512-8Py1GbZi5zsclYSFcPAH4H5xfTbeD0bOREA7qP/t8bW4MbOSlPl8sbqHOedEV7O+Bxyvxm6xs/v6BXJGe+JDNA==}
+  match-sorter@8.4.0:
+    resolution: {integrity: sha512-J2IUQRilMMT/+rbVAMQkfONxSEwVudu/ipNI1uQMM35aZA9LlHI7xL8v9oj1MufS1mw5laddnPsnP0pSDbLJWQ==}
 
   math-intrinsics@1.1.0:
     resolution: {integrity: sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g==}
@@ -9050,7 +9050,7 @@ snapshots:
     optionalDependencies:
       react: 19.3.0
 
-  match-sorter@8.3.0:
+  match-sorter@8.4.0:
     dependencies:
       '@babel/runtime': 7.29.7
       remove-accents: 0.5.0
